@@ -1,0 +1,66 @@
+{
+  "assets/images/projects/hil-experimental-setup-thumb.webp": {
+    "h": 365,
+    "w": 800
+  },
+  "assets/images/projects/hil-experimental-setup.webp": {
+    "h": 912,
+    "w": 2000
+  },
+  "assets/images/projects/ieee39-bus-rtds-thumb.webp": {
+    "h": 667,
+    "w": 800
+  },
+  "assets/images/projects/ieee39-bus-rtds.webp": {
+    "h": 1667,
+    "w": 2000
+  },
+  "assets/images/projects/ieee9-bus-gfm-validation-thumb.webp": {
+    "h": 625,
+    "w": 800
+  },
+  "assets/images/projects/ieee9-bus-gfm-validation.webp": {
+    "h": 1562,
+    "w": 2000
+  },
+  "assets/images/projects/ieee9-bus-modified-thumb.webp": {
+    "h": 640,
+    "w": 800
+  },
+  "assets/images/projects/ieee9-bus-modified.webp": {
+    "h": 1600,
+    "w": 2000
+  },
+  "assets/images/projects/realtime-control-setup-thumb.webp": {
+    "h": 473,
+    "w": 800
+  },
+  "assets/images/projects/realtime-control-setup.webp": {
+    "h": 1181,
+    "w": 2000
+  },
+  "assets/images/projects/scenario-control-architecture-thumb.webp": {
+    "h": 344,
+    "w": 800
+  },
+  "assets/images/projects/scenario-control-architecture.webp": {
+    "h": 860,
+    "w": 2000
+  },
+  "assets/images/projects/tekvel-test-architecture-thumb.webp": {
+    "h": 350,
+    "w": 800
+  },
+  "assets/images/projects/tekvel-test-architecture.webp": {
+    "h": 875,
+    "w": 2000
+  },
+  "assets/images/projects/vsm-virtual-governor-control-thumb.webp": {
+    "h": 277,
+    "w": 800
+  },
+  "assets/images/projects/vsm-virtual-governor-control.webp": {
+    "h": 693,
+    "w": 2000
+  }
+}
