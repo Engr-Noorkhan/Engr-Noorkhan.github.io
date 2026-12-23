@@ -52,12 +52,13 @@ function glance(m) {
   const published = m.publications.filter((p) => p.status === 'published').length;
   const other = nPub - published;
   const cur = m.experience.find((e) => e.current);
-  const msc = m.education.find((e) => e.gpa);
   const items = [];
   if (cur) items.push({ big: 'Industrial PhD', small: `${cur.org}, since ${cur.period.split(' – ')[0]}` });
   if (nPub) items.push({ big: String(nPub), small: `${m.firstAuthorAll ? 'first-author ' : ''}${nPub === 1 ? 'publication' : 'publications'}: ${published} published${other ? `, ${other} under review` : ''}`, href: '#publications' });
   if (m.talks.length) items.push({ big: String(m.talks.length), small: `conference ${m.talks.length === 1 ? 'presentation' : 'presentations'}`, href: '#talks' });
-  if (msc) items.push({ big: msc.gpa.replace(/\s/g, ''), small: `MSc GPA at ${msc.institution.replace(/ \(.*\)/, '').replace('Skolkovo Institute of Science and Technology', 'Skoltech')}${msc.qualifier ? ', ' + msc.qualifier : ''}`, href: '#education' });
+  // Where the work is based, taken from `affiliations` in content/site.mjs ("Institution, City, Country").
+  const places = (m.site.affiliations || []).map((a) => a.label.split(', '));
+  if (places.length) items.push({ big: places.map((a) => a[a.length - 1]).join(' / '), small: places.map((a) => a[0]).join(' and ') });
   if (!items.length) return '';
   return html`
 <section class="glance glance--${heroTheme(m)}" aria-label="At a glance">
