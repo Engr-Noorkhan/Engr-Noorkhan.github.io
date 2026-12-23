@@ -5,20 +5,20 @@
 
 export const skills = [
   {
-    group: 'Programming',
-    items: ['Python', 'C++'],
-  },
-  {
-    group: 'Data science and AI',
-    items: ['Scikit-Learn', 'NumPy', 'SciPy', 'Matplotlib', 'AI-based contingency detection'],
+    group: 'Simulation and real-time',
+    items: ['RTDS', 'dSPACE MicroLabBox II', 'MATLAB/Simulink', 'PSCAD'],
   },
   {
     group: 'Power systems software',
     items: ['PSS®E', 'ETAP', 'PandaPower', 'LabVIEW'],
   },
   {
-    group: 'Simulation and real-time',
-    items: ['RTDS', 'dSPACE MicroLabBox II', 'MATLAB/Simulink', 'PSCAD'],
+    group: 'Programming',
+    items: ['Python', 'C++', 'NumPy', 'SciPy', 'Matplotlib'],
+  },
+  {
+    group: 'AI',
+    items: ['Scikit-Learn', 'AI-based contingency detection'],
   },
   {
     group: 'Control systems',
