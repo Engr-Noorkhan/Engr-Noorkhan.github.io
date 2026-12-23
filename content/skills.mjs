@@ -1,6 +1,7 @@
 // ============================================================================
 //  SKILLS  —  grouped tags. No percentages or bars: list only what you can use.
 //  Add or rename groups freely; they render in this order.
+//  On wide screens the first four groups sit in the left column, the rest on the right.
 // ============================================================================
 
 export const skills = [
@@ -13,12 +14,12 @@ export const skills = [
     items: ['PSS®E', 'ETAP', 'PandaPower', 'LabVIEW'],
   },
   {
-    group: 'Programming',
-    items: ['Python', 'C++', 'NumPy', 'SciPy', 'Matplotlib'],
+    group: 'Programming and AI',
+    items: ['Python', 'C++', 'NumPy', 'SciPy', 'Matplotlib', 'Scikit-Learn', 'PyTorch', 'AI-based contingency detection'],
   },
   {
-    group: 'AI',
-    items: ['Scikit-Learn', 'AI-based contingency detection'],
+    group: 'Design tools',
+    items: ['EAGLE (PCB)', 'SolidWorks', 'AutoCAD'],
   },
   {
     group: 'Research and technical tools',
@@ -27,10 +28,6 @@ export const skills = [
   {
     group: 'Control systems',
     items: ['Virtual synchronous machine (VSM) control', 'Adaptive droop control', 'Optimisation-based inertia and damping control', 'Differential Evolution', 'Eigenvalue-constrained stability'],
-  },
-  {
-    group: 'Design tools',
-    items: ['EAGLE (PCB)', 'SolidWorks', 'AutoCAD'],
   },
 ];
 
