@@ -13,12 +13,14 @@ export default {
   siteUrl: 'https://engr-noorkhan.github.io',
 
   title: 'Noor Khan | Industrial PhD Researcher, Cyber-Physical Energy Systems',
+  // The description and keywords are not shown on the page: they are the text that Google and link previews use.
   description:
     'Noor Khan is an Industrial PhD researcher at the University of Oldenburg and SingularLogic S.A. ' +
-    'Research on SCADA security, grid-forming inverters, AI-based contingency detection and hardware-in-the-loop validation.',
+    'Research on power systems cybersecurity, SCADA security and AI-based anomaly detection.',
   keywords: [
-    'Noor Khan', 'Industrial PhD', 'cyber-physical energy systems', 'SCADA security', 'smart grid',
-    'grid-forming inverters', 'power system stability', 'hardware-in-the-loop', 'RTDS', 'University of Oldenburg', 'SingularLogic',
+    'Noor Khan', 'Industrial PhD', 'power systems cybersecurity', 'cyber-physical energy systems', 'SCADA security',
+    'trust-state assessment', 'anomaly detection', 'smart grid', 'grid-forming inverters', 'power system stability',
+    'hardware-in-the-loop', 'RTDS', 'dSPACE', 'University of Oldenburg', 'SingularLogic',
   ],
 
   // Hero introduction (plain text, `**bold**` and `[text](url)` are supported).
@@ -26,19 +28,18 @@ export default {
     'I am an Industrial PhD researcher in Cyber-Physical Energy Systems at the [University of Oldenburg](https://uol.de/en/), Germany, ' +
       'hosted by [SingularLogic S.A.](https://portal.singularlogic.eu/) in Athens, Greece. My doctoral work develops a hardware-aware ' +
       'trust-state assessment framework for SCADA systems, aimed at detecting stealthy attacks.',
-    'Before the PhD I completed an MSc in Energy Systems at Skoltech, where my research focused on AI-based contingency detection, dynamic stability of low-inertia grids and contingency-sensitive control of grid-forming inverters, validated with RTDS and control-in-the-loop experiments.',
+    'Before the PhD I completed an MSc in Energy Systems at Skoltech, where I focused on AI-based contingency detection, ' +
+      'dynamic stability of low-inertia grids and contingency-sensitive control of grid-forming inverters, ' +
+      'validated with RTDS and MicroLabBox.',
   ],
 
-  // Short chips shown in the hero. Keep to 6–8.
+  // Short chips shown in the hero. Keep to 5–8.
   heroInterests: [
     'Power systems cybersecurity',
-    'SCADA security',
     'Trust-state assessment',
     'AI-based anomaly detection',
-    'Real-time digital simulator (RTDS)',
+    'RTDS',
     'dSPACE MicroLabBox II',
-    'MATLAB',
-    'PSS®E',
   ],
 
   // Shown under the photo and in the footer: the institution and where it is.
