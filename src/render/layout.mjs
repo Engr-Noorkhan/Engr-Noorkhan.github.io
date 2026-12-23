@@ -75,7 +75,6 @@ function hero(m) {
   return html`
 <section class="hero hero--${heroTheme(m)}" id="top" aria-labelledby="hero-title">
   <div class="hero__text">
-    <p class="hero__role">${site.role}</p>
     <h1 id="hero-title">${site.name}</h1>
     <p class="hero__tagline">${site.tagline}</p>
     <div class="hero__intro">${site.intro.map((p) => html`<p>${md(p)}</p>`)}</div>
