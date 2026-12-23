@@ -1246,6 +1246,22 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   }
+  /* with four items the last one ("Germany / Greece") is the longest, so it gets the widest column;
+     on a mid-size screen the four items sit two by two instead */
+  @media (min-width: 1041px) {
+    .glance__list:has(> li:nth-child(4):last-child) {
+      grid-template-columns: 1.05fr 1fr 0.9fr 1.45fr;
+    }
+  }
+  @media (min-width: 901px) and (max-width: 1040px) {
+    .glance__list:has(> li:nth-child(4):last-child) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .glance__list:has(> li:nth-child(4):last-child) li:nth-child(odd) .glance__item {
+      padding-left: 0;
+      border-left: 0;
+    }
+  }
   .glance__item {
     display: grid;
     gap: 4px;
