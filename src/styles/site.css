@@ -1816,10 +1816,18 @@
   .skillgrid {
     columns: 2 320px;
     column-gap: 56px;
+    container-type: inline-size;
   }
   .skillgroup {
     break-inside: avoid;
     margin-bottom: 34px;
+  }
+  /* With two columns, the first four groups fill the left column and the rest the right.
+     (696px = two 320px columns plus the gap; below that the groups simply stack.) */
+  @container (min-width: 696px) {
+    .skillgroup:nth-child(4) {
+      break-after: column;
+    }
   }
   .skillgroup h4 {
     margin-bottom: 4px;
