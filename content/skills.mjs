@@ -21,12 +21,12 @@ export const skills = [
     items: ['Scikit-Learn', 'AI-based contingency detection'],
   },
   {
-    group: 'Control systems',
-    items: ['Virtual synchronous machine (VSM) control', 'Adaptive droop control', 'Optimisation-based inertia and damping control', 'Differential Evolution', 'Eigenvalue-constrained stability'],
-  },
-  {
     group: 'Research and technical tools',
     items: ['SCADA systems', 'IEC 61850 (Sampled Values, GOOSE)', 'Tekvel Magic', 'Hardware-in-the-loop testing'],
+  },
+  {
+    group: 'Control systems',
+    items: ['Virtual synchronous machine (VSM) control', 'Adaptive droop control', 'Optimisation-based inertia and damping control', 'Differential Evolution', 'Eigenvalue-constrained stability'],
   },
   {
     group: 'Design tools',
