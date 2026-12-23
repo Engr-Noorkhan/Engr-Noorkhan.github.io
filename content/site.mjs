@@ -26,22 +26,25 @@ export default {
     'I am an Industrial PhD researcher in Cyber-Physical Energy Systems at the [University of Oldenburg](https://uol.de/en/), Germany, ' +
       'hosted by [SingularLogic S.A.](https://portal.singularlogic.eu/) in Athens, Greece. My doctoral work develops a hardware-aware ' +
       'trust-state assessment framework for SCADA systems, aimed at detecting stealthy attacks.',
-    'Before the PhD I completed an MSc in Energy Systems at Skoltech, where my research focused on contingency-aware control of ' +
-      'grid-forming inverters, validated with RTDS and hardware-in-the-loop experiments.',
+    'Before the PhD I completed an MSc in Energy Systems at Skoltech, where my research focused on AI-based contingency detection, dynamic stability of low-inertia grids and contingency-sensitive control of grid-forming inverters, validated with RTDS and control-in-the-loop experiments.',
   ],
 
-  // Short chips shown in the hero. Keep to 5–6.
+  // Short chips shown in the hero. Keep to 6–8.
   heroInterests: [
+    'Power systems cybersecurity',
     'SCADA security',
     'Trust-state assessment',
-    'Grid-forming inverters',
-    'AI-based contingency detection',
-    'Hardware-in-the-loop validation',
+    'AI-based anomaly detection',
+    'Real-time digital simulator (RTDS)',
+    'dSPACE MicroLabBox II',
+    'MATLAB',
+    'PSS®E',
   ],
 
+  // Shown under the photo and in the footer: the institution and where it is.
   affiliations: [
-    { label: 'University of Oldenburg', url: 'https://uol.de/en/' },
-    { label: 'SingularLogic S.A.', url: 'https://portal.singularlogic.eu/' },
+    { label: 'University of Oldenburg, Germany', url: 'https://uol.de/en/' },
+    { label: 'SingularLogic S.A., Athens, Greece', url: 'https://portal.singularlogic.eu/' },
   ],
 
   // Colour theme of the top section: 'light' (white and pale blue, the default) or 'navy' (the dark blue version).
