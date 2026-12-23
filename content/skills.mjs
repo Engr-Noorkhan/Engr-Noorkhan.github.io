@@ -15,7 +15,7 @@ export const skills = [
   },
   {
     group: 'Programming and AI',
-    items: ['Python', 'C++', 'NumPy', 'SciPy', 'Matplotlib', 'Scikit-Learn', 'PyTorch', 'AI-based contingency detection'],
+    items: ['Python', 'C++', 'NumPy', 'SciPy', 'Matplotlib', 'Scikit-Learn', 'AI-based contingency detection'],
   },
   {
     group: 'Design tools',
